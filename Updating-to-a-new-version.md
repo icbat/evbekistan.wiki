@@ -21,3 +21,5 @@ Copy the files and folders you want to bring over into the new instance's Minecr
 
 
 ![copy the Xaeros folder and options.txt, for example](https://user-images.githubusercontent.com/711905/102724707-1acd5c00-42d7-11eb-85fd-db32833eebcd.png)
+
+For options.txt, you might need to run minecraft first to let it generate one of these before replacing it
